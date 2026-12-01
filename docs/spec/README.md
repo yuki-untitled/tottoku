@@ -8,4 +8,5 @@
 | [ingest.md](ingest.md) | 取り込み（denpa・フォルダ、二重に取り込まない） | 含む | 未実装 |
 | [rules.md](rules.md) | 自動処理のルール（取り込まない・残す・MP4 を作る） | 含む（CM を切るのは後） | 未実装 |
 | [library.md](library.md) | ライブラリ（シリーズごとの一覧・検索・MP4 の再生・ダウンロード・削除） | 含む | 未実装 |
-| [storage.md](storage.md) | ファイルの置き方（tottoku が無くても使える・ファイルから作り直せる） | 含む | 未実装 |
+| [storage.md](storage.md) | ファイルの置き方（tottoku が無くても使える・ファイルから作り直せる） | 含む | 実装済み（Jellyfin での確認は未） |
+| [deploy.md](deploy.md) | 動かし方（Docker のイメージ・置き場所と設定・起動したとき） | 含む（amd64 だけ） | 土台を実装済み（画面はまだ） |

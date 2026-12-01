@@ -1,0 +1,19 @@
+# tottoku を Docker で動かす。`docker compose up -d --build` で作って起動する。
+# 仕様: docs/spec/deploy.md
+services:
+  tottoku:
+    build: .
+    platform: linux/amd64 # 初版は amd64 だけ
+    image: tottoku:local
+    ports:
+      - "8080:8080" # 画面
+    environment:
+      TZ: Asia/Tokyo
+      PUID: "1000" # 保存先に作るファイルの持ち主
+      PGID: "1000"
+    volumes:
+      - ./library:/library # 保存先
+      - ./config:/config # 設定のフォルダ
+      # 取り込むフォルダ（使うときだけ）。読み取りだけで付ける
+      # - /mnt/recordings:/import/recordings:ro
+    restart: unless-stopped

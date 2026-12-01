@@ -1,1 +1,4 @@
 CLAUDE.md
+# compose.yaml で付ける保存先と設定のフォルダ
+/library/
+/config/
